@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+	<AddIn Type="Command">
+		<Assembly>"C:\Program Files\RevitAPITrainig\RevitAPITrainigVolumeSelectedWalls.dll"</Assembly>
+		<AddInId>0E4417DF-C5FC-4488-8446-2F017E004842</AddInId>
+		<FullClassName>RevitAPITrainigVolumeSelectedWalls.Main</FullClassName>
+		<VendorId>ADSK</VendorId>
+		<Text>Объём выбранных стен</Text>
+	</AddIn>
+</RevitAddIns>

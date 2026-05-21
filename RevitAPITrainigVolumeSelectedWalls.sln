@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37301.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RevitAPITrainigVolumeSelectedWalls", "RevitAPITrainigVolumeSelectedWalls\RevitAPITrainigVolumeSelectedWalls.csproj", "{75CCA59D-5EE6-4AE4-BDF7-6BF851C97C75}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{75CCA59D-5EE6-4AE4-BDF7-6BF851C97C75}.Debug|Any CPU.ActiveCfg = Debug|x64
+		{75CCA59D-5EE6-4AE4-BDF7-6BF851C97C75}.Debug|Any CPU.Build.0 = Debug|x64
+		{75CCA59D-5EE6-4AE4-BDF7-6BF851C97C75}.Debug|x64.ActiveCfg = Debug|x64
+		{75CCA59D-5EE6-4AE4-BDF7-6BF851C97C75}.Debug|x64.Build.0 = Debug|x64
+		{75CCA59D-5EE6-4AE4-BDF7-6BF851C97C75}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{75CCA59D-5EE6-4AE4-BDF7-6BF851C97C75}.Release|Any CPU.Build.0 = Release|Any CPU
+		{75CCA59D-5EE6-4AE4-BDF7-6BF851C97C75}.Release|x64.ActiveCfg = Release|x64
+		{75CCA59D-5EE6-4AE4-BDF7-6BF851C97C75}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F0C7E7BB-15B9-408E-9C0E-5239E80ED4FB}
+	EndGlobalSection
+EndGlobal
